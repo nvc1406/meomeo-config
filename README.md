@@ -9,7 +9,7 @@ Phần người dùng tự chỉnh trong app luôn được ưu tiên hơn tệp
 ## Ra bản mới
 
 1. Sửa `config.json`.
-2. Tăng `version`, ví dụ từ `1.1.1` lên `1.1.2`. App chỉ nhận bản có số lớn hơn bản đang dùng.
+2. Tăng `version`, ví dụ từ `1.0.0` lên `1.0.1`. App chỉ nhận bản có số lớn hơn bản đang dùng.
 3. Ghi `notes` thật ngắn. App hiện dòng này trước khi người dùng cập nhật.
 4. Commit lên nhánh `main`. Trang web đổi theo sau khoảng một đến mười phút.
 
