@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.0",
-  "notes": "Thêm chó, thỏ và người.",
+  "version": "1.1.1",
+  "notes": "Thêm chó và thỏ.",
   "species": {
     "cat": {
       "label": "Mèo",
@@ -38,20 +38,6 @@
       "nose": 1.5,
       "tail": { "kind": "puff", "width": 8.5, "length": 1 },
       "parts": [{"on": "head", "shape": "ball", "at": [5, -9, 14], "size": [5, 4, 4], "color": "accent", "mirror": true}]
-    },
-    "person": {
-      "label": "Người",
-      "cry": "XIN CHÀO",
-      "voice": false,
-      "upright": true,
-      "head": [21, 21, 20],
-      "legs": 0.95,
-      "ears": { "kind": "round", "x": 20.5, "y": -1, "width": 4, "length": 1 },
-      "eyes": { "x": 8.5, "size": 0.85 },
-      "nose": 0,
-      "tail": { "kind": "none", "width": 9.5, "length": 1 },
-      "dress": { "body": "accent", "arms": "accent", "hands": "fur", "legs": "#3B4A6B", "feet": "#33302E" },
-      "parts": [{"on": "head", "shape": "ball", "at": [0, 5, -5], "size": [23.5, 20.5, 20], "color": "nose"}, {"on": "head", "shape": "ball", "at": [0, 15, 6], "size": [19.5, 7.5, 14.5], "color": "nose"}]
     }
   },
   "coats": {
@@ -69,9 +55,7 @@
     "Chó vàng": { "fur": "#E2A75C", "accent": "#FBEBCF", "eye": "#8A5A2B", "nose": "#2B2220", "pattern": 0, "head": 100, "ear": 100, "body": 108, "tail": 100, "species": "dog" },
     "Chó đen": { "fur": "#2B2C33", "accent": "#C98A4B", "eye": "#C98A4B", "nose": "#141414", "pattern": 0, "head": 100, "ear": 100, "body": 104, "tail": 100, "species": "dog" },
     "Thỏ trắng": { "fur": "#FAF8F4", "accent": "#FFFFFF", "eye": "#D9576B", "nose": "#F08F96", "pattern": 0, "head": 100, "ear": 100, "body": 112, "tail": 100, "species": "rabbit" },
-    "Thỏ nâu": { "fur": "#B98E68", "accent": "#F6E7D3", "eye": "#5A3A28", "nose": "#E58F92", "pattern": 0, "head": 100, "ear": 100, "body": 116, "tail": 100, "species": "rabbit" },
-    "Bạn áo xanh": { "fur": "#F2C9A5", "accent": "#3E9C96", "eye": "#5A3A28", "nose": "#3A2A24", "pattern": 0, "head": 100, "ear": 100, "body": 92, "tail": 100, "species": "person" },
-    "Bạn áo đỏ": { "fur": "#E8B48C", "accent": "#D9534F", "eye": "#4A3226", "nose": "#1F1A1C", "pattern": 0, "head": 100, "ear": 100, "body": 88, "tail": 100, "species": "person" }
+    "Thỏ nâu": { "fur": "#B98E68", "accent": "#F6E7D3", "eye": "#5A3A28", "nose": "#E58F92", "pattern": 0, "head": 100, "ear": 100, "body": 116, "tail": 100, "species": "rabbit" }
   },
   "personalities": {
     "Cân bằng": { "values": [50, 50, 50, 50, 25, 55, 55, 55] },

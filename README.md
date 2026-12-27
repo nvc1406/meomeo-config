@@ -9,7 +9,7 @@ Phần người dùng tự chỉnh trong app luôn được ưu tiên hơn tệp
 ## Ra bản mới
 
 1. Sửa `config.json`.
-2. Tăng `version`, ví dụ từ `1.1.0` lên `1.1.1`. App chỉ nhận bản có số lớn hơn bản đang dùng.
+2. Tăng `version`, ví dụ từ `1.1.1` lên `1.1.2`. App chỉ nhận bản có số lớn hơn bản đang dùng.
 3. Ghi `notes` thật ngắn. App hiện dòng này trước khi người dùng cập nhật.
 4. Commit lên nhánh `main`. Trang web đổi theo sau khoảng một đến mười phút.
 
@@ -33,7 +33,7 @@ Thêm loài vào `species`, rồi thêm ít nhất một mẫu vào `coats` có 
 | dress | màu áo quần: body, arms, hands, legs, feet |
 | parts | bộ phận thêm: `on` (head, chest, hips), `shape` (ball, line, cone), `at`, `to`, `size`, `color`, `mirror` |
 
-Màu là `#RRGGBB` hoặc một trong các tên `fur`, `accent`, `eye`, `nose` để lấy theo mẫu ngoại hình. Chó, thỏ và người trong tệp là ví dụ để chép lại.
+Màu là `#RRGGBB` hoặc một trong các tên `fur`, `accent`, `eye`, `nose` để lấy theo mẫu ngoại hình. Chó và thỏ trong tệp là ví dụ để chép lại.
 
 Mọi loài dùng chung bộ xương và động tác có sẵn trong app. Bộ xương hoặc dáng đi khác hẳn cần bản app mới.
 
