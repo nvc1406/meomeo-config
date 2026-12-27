@@ -69,11 +69,11 @@
     "Béo ú": {
       "values": [22, 30, 60, 92, 3, 100, 12, 100],
       "temper": "Heavy",
-      "schedule": [{"minute": 720, "length": 60, "kind": 1}, {"minute": 1080, "length": 60, "kind": 1}, {"minute": 780, "length": 150, "kind": 2}, {"minute": 1140, "length": 120, "kind": 2}]
+      "schedule": [{"minute": 660, "length": 60, "kind": 1}, {"minute": 960, "length": 60, "kind": 1}, {"minute": 720, "length": 150, "kind": 2}, {"minute": 1020, "length": 120, "kind": 2}, {"minute": 1380, "length": 420, "kind": 2}]
     },
     "Ngốc nghếch": { "values": [82, 72, 30, 12, 48, 60, 85, 25], "temper": "Goofy" }
   },
-  "schedule": [{"minute": 720, "length": 30, "kind": 1}, {"minute": 1140, "length": 30, "kind": 2}, {"minute": 480, "length": 30, "kind": 0}, {"minute": 900, "length": 30, "kind": 0}],
+  "schedule": [{"minute": 660, "length": 30, "kind": 1}, {"minute": 960, "length": 30, "kind": 1}, {"minute": 720, "length": 30, "kind": 2}, {"minute": 1020, "length": 30, "kind": 2}, {"minute": 1380, "length": 420, "kind": 2}],
   "cats": {
     "1": { "name": "Tuyết", "look": "Trắng hai màu mắt", "personality": "Kiêu kì" },
     "2": { "name": "Cam", "look": "Mướp cam", "personality": "Nghịch ngợm" },
@@ -91,8 +91,8 @@
     "pranks": [80, 140],
     "pointerRest": 90,
     "copyOneIn": 6,
-    "middleWidth": 0.6,
-    "middleHeight": 0.56,
+    "middleWidth": 0.7,
+    "middleHeight": 0.64,
     "nightFrom": 22,
     "nightTo": 5,
     "fullScreenSeconds": 8
